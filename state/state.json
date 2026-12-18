@@ -1,12 +1,12 @@
 {
   "QQQ": {
-    "last_level": 3,
-    "last_drawdown": -16.73,
-    "last_updated": "2026-12-11T09:58:43.793598+00:00"
+    "last_level": 2,
+    "last_drawdown": -12.15,
+    "last_updated": "2026-12-18T23:20:57.376622+00:00"
   },
   "SPY": {
-    "last_level": 2,
-    "last_drawdown": -10.48,
-    "last_updated": "2026-12-15T14:54:07.464279+00:00"
+    "last_level": 1,
+    "last_drawdown": -7.69,
+    "last_updated": "2026-12-18T23:20:58.105719+00:00"
   }
 }
